@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إدارة متجر الأعشاب</string>
+    <string name="manage_storage">إدارة المخزون</string>
+    <string name="selling">البيع</string>
+    <string name="add_ingredient">إضافة مكون</string>
+    <string name="add_recipe">إضافة وصفة</string>
+    <string name="ingredient_name">اسم المكون</string>
+    <string name="amount">الكمية (جرام)</string>
+    <string name="price_per_gram">السعر لكل جرام</string>
+    <string name="description">الوصف (اختياري)</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="recipe_name">اسم الوصفة</string>
+    <string name="ingredients">المكونات</string>
+    <string name="select_ingredient">اختر المكون</string>
+    <string name="amount_needed">الكمية المطلوبة</string>
+    <string name="add">إضافة</string>
+    <string name="remove">إزالة</string>
+    <string name="total_price">السعر الإجمالي</string>
+    <string name="sell">بيع</string>
+    <string name="sell_ingredient">بيع مكون</string>
+    <string name="sell_recipe">بيع وصفة</string>
+    <string name="low_stock">مخزون منخفض</string>
+    <string name="ingredient_not_found">المكون غير موجود</string>
+    <string name="add_new_ingredient">هل تريد إضافة هذا المكون؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="error_empty_name">الاسم مطلوب</string>
+    <string name="error_invalid_amount">الكمية غير صحيحة</string>
+    <string name="error_invalid_price">السعر غير صحيح</string>
+    <string name="success_added">تمت الإضافة بنجاح</string>
+    <string name="success_sold">تمت عملية البيع بنجاح</string>
+    <string name="error_insufficient_stock">المخزون غير كافٍ</string>
+    <string name="affected_recipes">الوصفات المتأثرة</string>
+    <string name="missing_ingredients">المكونات الناقصة</string>
+    <string name="view_all_ingredients">عرض جميع المكونات</string>
+    <string name="view_all_recipes">عرض جميع الوصفات</string>
+</resources>
